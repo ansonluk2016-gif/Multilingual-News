@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multilingual News | Hong Kong</title>
+    <style>
+        /* Basic clean styling for a news site */
+        :root {
+            --primary: #2C3E50;
+            --secondary: #3498DB;
+            --accent: #F1C40F;
+            --light: #ECF0F1;
+            --dark: #27AE60;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+        header {
+            background-color: var(--primary);
+            color: white;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            margin: 0;
+        }
+        .subtitle {
+            font-size: 0.9rem;
+            color: var(--light);
+            margin-top: 5px;
+        }
+        .language-switcher select {
+            padding: 8px 12px;
+            font-size: 1rem;
+            border-radius: 4px;
+            border: none;
+            cursor: pointer;
+        }
+        nav {
+            background-color: white;
+            padding: 10px 5%;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        nav a {
+            margin-right: 20px;
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: bold;
+        }
+        nav a:hover {
+            color: var(--secondary);
+        }
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 20px auto;
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 20px;
+        }
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            margin-bottom: 20px;
+        }
+        .tag {
+            display: inline-block;
+            background: var(--accent);
+            color: #333;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            font-weight: bold;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+        .feature-tag {
+            background: var(--secondary);
+            color: white;
+        }
+        h2 {
+            margin-top: 0;
+            color: var(--primary);
+        }
+        .news-title {
+            font-size: 1.5rem;
+            margin: 10px 0;
+        }
+        .summary {
+            line-height: 1.6;
+            color: #555;
+        }
+        .read-more {
+            display: inline-block;
+            margin-top: 15px;
+            color: var(--secondary);
+            text-decoration: none;
+            font-weight: bold;
+        }
+        /* Mobile Responsiveness */
+        @media (max-width: 768px) {
+            .container {
+                grid-template-columns: 1fr;
+            }
+            header {
+                flex-direction: column;
+                text-align: center;
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div>
+            <h1 class="logo">Multilingual News</h1>
+            <div class="subtitle">Quick Info. Your Native Language. Hong Kong Context.</div>
+        </div>
+        <div class="language-switcher">
+            <select aria-label="Select Language">
+                <option value="en">English</option>
+                <option value="tl">Tagalog (Filipino)</option>
+                <option value="id">Bahasa Indonesia</option>
+                <option value="th">ไทย (Thai)</option>
+                <option value="hi">हिन्दी (Hindi)</option>
+            </select>
+        </div>
+    </header>
+
+    <nav>
+        <a href="#">Top Local Stories</a>
+        <a href="#">SEA Community Features</a>
+        <a href="#">About Us</a>
+    </nav>
+
+    <div class="container">
+        <main>
+            <article class="card">
+                <span class="tag feature-tag">Feature Story</span>
+                <h2 class="news-title">Closure of Deliveroo Reveals Unfair Work Conditions, Users Concerned about Delivery Fee</h2>
+                <p class="summary">An in-depth look at how the shifting landscape of gig economy platforms in Hong Kong is disproportionately affecting non-local workers. We speak to delivery riders from the Southeast Asian community about their daily struggles and what changes they hope to see in labor protections.</p>
+                <a href="#" class="read-more">Read Full Story &rarr;</a>
+            </article>
+
+            <article class="card">
+                <span class="tag feature-tag">Culture & Community</span>
+                <h2 class="news-title">Finding Home: Celebrating Southeast Asian Festivals in the Heart of HK</h2>
+                <p class="summary">A photo essay and feature story bridging the gap for local residents interested in the vibrant cultural traditions of our non-local neighbors.</p>
+                <a href="#" class="read-more">Read Full Story &rarr;</a>
+            </article>
+        </main>
+
+        <aside>
+            <div class="card">
+                <span class="tag">Daily Briefs</span>
+                <h3>Today's Top Local News</h3>
+                
+                <div style="border-bottom: 1px solid #eee; padding-bottom: 10px; margin-bottom: 10px;">
+                    <strong style="color: var(--primary);">Transport Update:</strong>
+                    <p style="margin: 5px 0; font-size: 0.9rem;">MTR announces new fare adjustments starting next month. Here is what it means for your daily commute.</p>
+                </div>
+
+                <div style="border-bottom: 1px solid #eee; padding-bottom: 10px; margin-bottom: 10px;">
+                    <strong style="color: var(--primary);">Weather Alert:</strong>
+                    <p style="margin: 5px 0; font-size: 0.9rem;">Typhoon signal No. 3 is expected to be issued later this evening. Prepare for heavy rains.</p>
+                </div>
+
+                <div style="border-bottom: 1px solid #eee; padding-bottom: 10px; margin-bottom: 10px;">
+                    <strong style="color: var(--primary);">Public Health:</strong>
+                    <p style="margin: 5px 0; font-size: 0.9rem;">New locations added to the community vaccination drive. Walk-ins available.</p>
+                </div>
+            </div>
+        </aside>
+    </div>
+
+</body>
+</html>
